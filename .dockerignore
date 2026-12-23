@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.*
+tmp/
+.vscode/
+.DS_Store
+README.md
+Dockerfile
+.dockerignore
+compose.yaml
