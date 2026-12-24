@@ -8,6 +8,7 @@ RUN CGO_ENABLED=0 go build -o /app .
 
 #Stage 2: the small final image
 FROM alpine:3.23 
+LABEL org.opencontainers.image.source=https://github.com/TsTrv/master-visit-counter
 RUN adduser -D -H appuser
 COPY --from=build /app /app
 USER appuser
