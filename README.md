@@ -65,7 +65,16 @@ $ docker images master-visit-counter
 IMAGE                        ID             DISK USAGE   CONTENT SIZE   EXTRA
 master-visit-counter:1.0.0   993068d37e44       33.4MB           11MB    U
 ```
- 
+
+## Published Docker Image
+
+Верзијата `1.0.0` е во GitHub Container Registry:
+
+```
+docker pull ghcr.io/tstrv/master-visit-counter:1.0.0
+```
+
+https://github.com/TsTrv/master-visit-counter/pkgs/container/master-visit-counter
  
 ## Апликацијата во browser
  
